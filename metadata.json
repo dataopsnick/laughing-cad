@@ -1,0 +1,6 @@
+{
+  "name": "Babel STEP — Procedural Relief Medallion CAD Studio",
+  "description": "Interactive 3D relief medallion viewer, parametric seed bijection encoder/decoder, and watertight ISO-10303-21 STEP & STL exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
